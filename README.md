@@ -2,10 +2,10 @@
 
 Meu nome é Júlia Marin
 
-- 💜 Estou estudando na [Alura](http://www.alura.com.br) 
-- 🎨 Estou me aprimorando na linguagem JavaScript 
-- 👩‍💻 Também participo do projeto programando talentos
-- 🤖 E estou desenvolvendo projetos com arduíno, envolvendo robótica e automação 
+- 💜 Estudei na [Alura](http://www.alura.com.br) 
+- 🎨 Me aprimorei em JavaScript e SQL
+- 👩‍💻 Sigo estudando tecnologias para automação de processos
+- 🤖 Estou desenvolvendo projetos com Planilhas e Análise de dados
 
 ✨*Utilizo esse espaço para minha organização e compartilhamento dos meu projetos* ✨
 
